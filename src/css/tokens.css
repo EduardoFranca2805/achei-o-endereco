@@ -1,0 +1,36 @@
+/* Todas as cores, espaços e tamanhos do app moram aqui (regra L3). */
+:root {
+  --cor-fundo: #f3f5f8;
+  --cor-superficie: #ffffff;
+  --cor-texto: #1c2430;
+  --cor-texto-suave: #5a6574;
+  --cor-borda: #d5dbe3;
+
+  --cor-primaria: #0f6e5c;
+  --cor-primaria-escura: #0a5244;
+  --cor-sobre-primaria: #ffffff;
+  --cor-primaria-clara: #e2f3ef;
+
+  --cor-erro: #b42318;
+  --cor-erro-fundo: #fdecea;
+  --cor-aviso: #7a4f00;
+  --cor-aviso-fundo: #fff3d1;
+  --cor-favorito: #c98a00;
+
+  --espaco-1: 4px;
+  --espaco-2: 8px;
+  --espaco-3: 12px;
+  --espaco-4: 16px;
+  --espaco-5: 24px;
+  --espaco-6: 32px;
+
+  --raio: 12px;
+  --raio-pequeno: 8px;
+  --sombra: 0 1px 3px rgb(0 0 0 / 0.08);
+
+  --fonte: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --fonte-pequena: 0.875rem;
+  --fonte-normal: 1rem;
+  --fonte-titulo: 1.375rem;
+  --fonte-destaque: 1.75rem;
+}
