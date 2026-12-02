@@ -1,10 +1,12 @@
 import { montarInicio } from '../paginas/inicio/inicio.js';
+import { montarFavoritos } from '../paginas/favoritos/favoritos.js';
 import { montarNaoEncontrado } from '../paginas/nao-encontrado/nao-encontrado.js';
 
 // A lista única de telas. O menu e o roteador leem daqui.
 // menu: true → aparece no menu.
 export const rotas = [
-  { caminho: '/', titulo: 'Início', menu: true, montar: montarInicio }
+  { caminho: '/', titulo: 'Início', menu: true, montar: montarInicio },
+  { caminho: '/favoritos', titulo: 'Favoritos', menu: true, montar: montarFavoritos }
 ];
 
 export const rotaNaoEncontrada = {
