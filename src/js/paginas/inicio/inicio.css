@@ -1,0 +1,5 @@
+.inicio__chamada { border-top: 4px solid var(--cor-primaria); }
+.inicio__chamada input[name="cep"] {
+  font-size: var(--fonte-titulo);
+  letter-spacing: 0.05em;
+}
