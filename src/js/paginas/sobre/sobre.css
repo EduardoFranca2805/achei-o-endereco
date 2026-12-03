@@ -1,0 +1,5 @@
+.sobre__cabecalho {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-1);
+}
