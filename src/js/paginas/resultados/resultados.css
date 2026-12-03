@@ -1,0 +1,11 @@
+.resultados__cabecalho {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-1);
+}
+.resultados__conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-4);
+}
+.resultados__controles input[type="search"] { width: 100%; }
